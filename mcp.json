@@ -1,0 +1,27 @@
+{
+  "name": "dotverdict-compliance-mcp",
+  "version": "1.0.0",
+  "protocolVersion": "2025-03-26",
+  "description": "Read-only U.S. federal compliance verdicts across FMCSA USDOT/MC motor carriers & brokers, U.S. DOL OSHA citations, and U.S. Coast Guard PSIX vessels.",
+  "publisher": {
+    "name": "Luli Labs Limited",
+    "companyNumber": "16050221",
+    "website": "https://dotverdict.com",
+    "contact": "hello@dotverdict.com"
+  },
+  "mcpServers": {
+    "dotverdict": {
+      "type": "http",
+      "url": "https://dotverdict.com/mcp"
+    }
+  },
+  "documentation": "https://dotverdict.com/docs",
+  "openapi": "https://dotverdict.com/openapi.json",
+  "skill": "https://dotverdict.com/skill.md",
+  "tools": [
+    "verify_usdot_carrier",
+    "lookup_mc_authority",
+    "check_osha_establishment",
+    "verify_uscg_vessel_cod"
+  ]
+}

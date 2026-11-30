@@ -1,0 +1,39 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.dotverdict/compliance",
+  "title": "DOT Verdict",
+  "description": "Verify U.S. FMCSA USDOT/MC carriers & brokers, DOL OSHA citations, and USCG vessel CODs.",
+  "version": "1.0.0",
+  "websiteUrl": "https://dotverdict.com/docs",
+  "repository": {
+    "url": "https://github.com/StoicEnso/dotverdict-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://dotverdict.com/icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://dotverdict.com/mcp"
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "authentication": "none (optional Bearer API key for higher limits)",
+      "readOnly": true,
+      "toolCount": 4,
+      "dataSource": "FMCSA SAFER & L&I, U.S. DOL OSHA Inspection Data, U.S. Coast Guard PSIX / NVDC",
+      "docs": "https://dotverdict.com/docs",
+      "serverCard": "https://dotverdict.com/.well-known/mcp.json",
+      "openapi": "https://dotverdict.com/openapi.json",
+      "skill": "https://dotverdict.com/skill.md"
+    }
+  }
+}

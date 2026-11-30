@@ -1,0 +1,49 @@
+# DOT Verdict MCP server
+
+Verify any U.S. FMCSA motor carrier or freight broker (USDOT / MC docket), U.S. Department of Labor OSHA establishment citation history, or U.S. Coast Guard PSIX commercial vessel Certificate of Documentation directly from your AI assistant or agent.
+
+Every verdict cites official federal records (FMCSA SAFER/L&I, DOL OSHA, USCG PSIX), live UTC timestamps, and direct links to both `https://dotverdict.com` and the underlying agency record.
+
+- **Endpoint (Streamable HTTP):** `https://dotverdict.com/mcp`
+- **Auth:** none required for read-only public access (30 req/min/IP); optional `Authorization: Bearer <api_key>` for higher API limits.
+- **Registry ID:** `com.dotverdict/compliance`
+- **Docs:** https://dotverdict.com/docs · **API (OpenAPI 3.1):** https://dotverdict.com/openapi.json · **Agent Skill:** https://dotverdict.com/skill.md
+
+## Connect
+
+Claude (Settings -> Connectors -> Add custom connector), ChatGPT, Cursor, VS Code, and any MCP client supporting Streamable HTTP (`2025-03-26`): add a remote server with the URL `https://dotverdict.com/mcp`.
+
+```json
+{
+  "mcpServers": {
+    "dotverdict": {
+      "type": "http",
+      "url": "https://dotverdict.com/mcp"
+    }
+  }
+}
+```
+
+## Tools (4, all read-only)
+
+| Tool | What it does |
+| :--- | :--- |
+| `verify_usdot_carrier` | Clear/Watch/Hold compliance verdict (`0-100`), FMCSA authority & safety rating, BMC-91X/BMC-84 insurance/bond status, 24-month OOS rates vs. national averages, and chameleon shared-phone checks |
+| `lookup_mc_authority` | Resolve MC, MX, or FF docket numbers or broker/carrier names to canonical USDOT authority and bond records |
+| `check_osha_establishment` | Decoded U.S. DOL OSHA `29 CFR` citations (`Willful`, `Repeat`, `Serious`, `Other`) benchmarked against 2025/2026 `29 CFR § 1903.15` statutory caps and abatement status |
+| `verify_uscg_vessel_cod` | U.S. Coast Guard PSIX vessel status, Certificate of Documentation expiration validation (catching past-due CODs), tonnage, hull specs, and open safety deficiencies |
+
+## Example prompts
+
+- "Run a DOT Verdict clearance check on USDOT 80806 and list its OOS rates and BMC-91X insurance."
+- "Look up freight broker docket MC-322572 and confirm active BMC-84 surety bond status."
+- "Check OSHA inspection history and 29 CFR citations for establishment 318014502."
+- "Verify USCG Certificate of Documentation expiration for vessel official number 1092502."
+
+## Agent Skill
+
+This repository also includes `SKILL.md` for Agent Skills compatible clients and `skills.sh`.
+
+---
+
+This repository holds the MCP registry listing (`server.json`), client manifest (`mcp.json`), Agent Skill (`SKILL.md`), and documentation. DOT Verdict is operated by **Luli Labs Limited** (UK Company No. 16050221), an independent public-record platform not affiliated with USDOT, DOL, or USCG and not an FCRA consumer reporting agency. Contact: hello@dotverdict.com.
