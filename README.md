@@ -1,5 +1,7 @@
 # DOT Verdict MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-stoicenso-dotverdict-mcp-07245142/badge.svg)](https://www.tensorblock.co/mcp/servers/github-stoicenso-dotverdict-mcp-07245142)
+
 Verify any U.S. FMCSA motor carrier or freight broker (USDOT / MC docket), U.S. Department of Labor OSHA establishment citation history, or U.S. Coast Guard PSIX commercial vessel Certificate of Documentation directly from your AI assistant or agent.
 
 Every verdict cites official federal records (FMCSA SAFER/L&I, DOL OSHA, USCG PSIX), live UTC timestamps, and direct links to both `https://dotverdict.com` and the underlying agency record.
