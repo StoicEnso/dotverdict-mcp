@@ -74,6 +74,14 @@ claude mcp add --transport http dotverdict https://dotverdict.com/mcp
 - **Research Guide:** [FMCSA BMC-35 Cancellation Alerts Guide](https://dotverdict.com/guides/fmcsa-bmc-35-cancellation-alerts)
 - **Open Dataset (CC BY 4.0):** [StoicEnso/fmcsa-carrier-oos-chameleon-dataset (CC BY 4.0)](https://github.com/StoicEnso/fmcsa-carrier-oos-chameleon-dataset)
 
+## Video Walkthroughs
+
+Channel: [DOT Verdict on YouTube (`@DOTVerdictApp`)](https://www.youtube.com/channel/UCxuMt1G4PA9EmKrhXNvaj5Q)
+
+- [Best Free FMCSA Carrier Check Tool 2027 (Live USDOT & BMC-91X)](https://youtu.be/P0ZsOLvJzso) (live walkthrough of USDOT clearance verdicts, BMC-91X insurance checks, and federal source links)
+- [Best FMCSA Carrier Vetting & BMC-35 Alert Tools Compared (2027)](https://youtu.be/Q9LmlpWD_SU) (50-state OOS study breakdown, CSV dataset walkthrough, comparison guide, and Remote MCP setup)
+- [Check USDOT Insurance & Chameleon Carriers in 2 Seconds #shorts](https://youtube.com/shorts/8HwmJk5RzMA) (60-second Short on instant USDOT insurance and shared-contact screening)
+
 ## Example prompts
 
 - "Run a DOT Verdict clearance check on USDOT 80806 and list its OOS rates and BMC-91X insurance."
