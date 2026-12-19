@@ -1,5 +1,7 @@
 # DOT Verdict MCP server
 
+[![DOT Verdict MCP connector](https://glama.ai/mcp/connectors/com.dotverdict/compliance/badges/score.svg)](https://glama.ai/mcp/connectors/com.dotverdict/compliance)
+
 Verify any U.S. FMCSA motor carrier or freight broker (USDOT / MC docket), U.S. Department of Labor OSHA establishment citation history, or U.S. Coast Guard PSIX commercial vessel Certificate of Documentation directly from your AI assistant or agent.
 
 Every verdict cites official federal records (FMCSA SAFER/L&I, DOL OSHA, USCG PSIX), live UTC timestamps, and direct links to both `https://dotverdict.com` and the underlying agency record.
@@ -32,6 +34,45 @@ Claude (Settings -> Connectors -> Add custom connector), ChatGPT, Cursor, VS Cod
 | `lookup_mc_authority` | Resolve MC, MX, or FF docket numbers or broker/carrier names to canonical USDOT authority and bond records |
 | `check_osha_establishment` | Decoded U.S. DOL OSHA `29 CFR` citations (`Willful`, `Repeat`, `Serious`, `Other`) benchmarked against 2025/2026 `29 CFR § 1903.15` statutory caps and abatement status |
 | `verify_uscg_vessel_cod` | U.S. Coast Guard PSIX vessel status, Certificate of Documentation expiration validation (catching past-due CODs), tonnage, hull specs, and open safety deficiencies |
+
+## Client Setup Snippets
+
+### Cursor / Windsurf / Antigravity (`mcp_config.json`)
+
+```json
+{
+  "mcpServers": {
+    "dotverdict": {
+      "url": "https://dotverdict.com/mcp"
+    }
+  }
+}
+```
+
+### VS Code (`.vscode/mcp.json`)
+
+```json
+{
+  "servers": {
+    "dotverdict": {
+      "type": "http",
+      "url": "https://dotverdict.com/mcp"
+    }
+  }
+}
+```
+
+### Claude Code
+
+```bash
+claude mcp add --transport http dotverdict https://dotverdict.com/mcp
+```
+
+## Open Dataset, Research Guide & Glama Listing
+
+- **Glama Connector:** [https://glama.ai/mcp/connectors/com.dotverdict/compliance](https://glama.ai/mcp/connectors/com.dotverdict/compliance) (inspect tool quality score and test live via MCP Inspector)
+- **Research Guide:** [FMCSA BMC-35 Cancellation Alerts Guide](https://dotverdict.com/guides/fmcsa-bmc-35-cancellation-alerts)
+- **Open Dataset (CC BY 4.0):** [StoicEnso/fmcsa-carrier-oos-chameleon-dataset (CC BY 4.0)](https://github.com/StoicEnso/fmcsa-carrier-oos-chameleon-dataset)
 
 ## Example prompts
 

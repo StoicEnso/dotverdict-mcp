@@ -3,7 +3,7 @@ name: dotverdict-compliance
 description: Verify U.S. FMCSA USDOT/MC motor carriers & freight brokers, DOL OSHA workplace citations & 2026 penalties, and USCG PSIX commercial vessel Certificates of Documentation via DOT Verdict's hosted read-only Remote MCP server (https://dotverdict.com/mcp) and REST API.
 ---
 
-# DOT Verdict — Federal Compliance Verification Skill (FMCSA + OSHA + USCG)
+# DOT Verdict: Federal Compliance Verification Skill (FMCSA + OSHA + USCG)
 
 Use this skill whenever a user asks to verify a U.S. trucking company, freight broker, USDOT number, MC docket, OSHA subcontractor safety history, or U.S. Coast Guard vessel Certificate of Documentation (COD).
 
@@ -32,7 +32,7 @@ Use this skill whenever a user asks to verify a U.S. trucking company, freight b
 ## Available Read-Only Tools
 
 1. **`verify_usdot_carrier`** (`{ "usdot": "80806" }`)
-   - Returns Clear/Watch/Hold (`PASS`/`WATCH`/`FAIL`) compliance verdict (`0–100`), operating authority status, FMCSA safety rating, BMC-91X public liability vs. BMC-84 broker surety bond, 24-month Vehicle & Driver OOS rates vs. national averages (`22.3%` / `6.7%`), chameleon shared-phone checks, and canonical `dotverdict.com/dot/{usdot}` + official `safer.fmcsa.dot.gov` URLs.
+   - Returns Clear/Watch/Hold (`PASS`/`WATCH`/`FAIL`) compliance verdict (`0-100`), operating authority status, FMCSA safety rating, BMC-91X public liability vs. BMC-84 broker surety bond, 24-month Vehicle & Driver OOS rates vs. national averages (`22.3%` / `6.7%`), chameleon shared-phone checks, and canonical `dotverdict.com/dot/{usdot}` + official `safer.fmcsa.dot.gov` URLs.
 2. **`lookup_mc_authority`** (`{ "mc_or_name": "MC-322572" }` or `{ "mc_or_name": "TQL" }`)
    - Resolves hyphenated/unhyphenated MC/MX/FF dockets or carrier/broker names to canonical USDOT authority history, insurance/bond status, and verdict.
 3. **`check_osha_establishment`** (`{ "query": "318014502" }`)
