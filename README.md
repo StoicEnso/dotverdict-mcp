@@ -10,6 +10,8 @@ Every verdict cites official federal records (FMCSA SAFER/L&I, DOL OSHA, USCG PS
 - **Auth:** none required for read-only public access (30 req/min/IP); optional `Authorization: Bearer <api_key>` for higher API limits.
 - **Registry ID:** `com.dotverdict/compliance`
 - **Docs:** https://dotverdict.com/docs · **API (OpenAPI 3.1):** https://dotverdict.com/openapi.json · **Agent Skill:** https://dotverdict.com/skill.md
+- **MCP Server Card (SEP-1649):** https://dotverdict.com/.well-known/mcp/server-card.json
+- **Google A2A Agent Card:** https://dotverdict.com/.well-known/agent.json (alias: https://dotverdict.com/.well-known/agent-card.json)
 
 ## Connect
 
