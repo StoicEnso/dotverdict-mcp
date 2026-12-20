@@ -74,6 +74,10 @@ claude mcp add --transport http dotverdict https://dotverdict.com/mcp
 
 - **Glama Connector:** [https://glama.ai/mcp/connectors/com.dotverdict/compliance](https://glama.ai/mcp/connectors/com.dotverdict/compliance) (inspect tool quality score and test live via MCP Inspector)
 - **Research Guide:** [FMCSA BMC-35 Cancellation Alerts Guide](https://dotverdict.com/guides/fmcsa-bmc-35-cancellation-alerts)
+- **Remote MCP Setup Guide (FMCSA, OSHA & USCG):** [FMCSA Remote MCP Server Guide](https://dotverdict.com/guides/fmcsa-remote-mcp-server)
+- **Chameleon Carrier Checker:** [Shared-Contact & Reincarnation Screening Tool](https://dotverdict.com/chameleon-carrier-checker)
+- **Commercial Compliance Services:** [DOT Compliance Services & Carrier Monitoring](https://dotverdict.com/dot-compliance-services)
+- **50-State Research Report:** [Carrier Out-of-Service Rates & Chameleon Signals Report](https://dotverdict.com/research/carrier-oos-chameleon-report)
 - **Open Dataset (CC BY 4.0):** [StoicEnso/fmcsa-carrier-oos-chameleon-dataset (CC BY 4.0)](https://github.com/StoicEnso/fmcsa-carrier-oos-chameleon-dataset)
 
 ## Video Walkthroughs
