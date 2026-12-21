@@ -102,3 +102,9 @@ This repository also includes `SKILL.md` for Agent Skills compatible clients and
 ---
 
 This repository holds the MCP registry listing (`server.json`), client manifest (`mcp.json`), Agent Skill (`SKILL.md`), and documentation. DOT Verdict is operated by **Luli Labs Limited** (UK Company No. 16050221), an independent public-record platform not affiliated with USDOT, DOL, or USCG and not an FCRA consumer reporting agency. Contact: hello@dotverdict.com.
+
+
+## Live Setup Guides & Free APIs
+
+- [FMCSA Chameleon Carrier Checker API (Free REST JSON + MCP)](https://dotverdict.com/chameleon-carrier-checker#chameleon-checker-api)
+- [Free FMCSA, OSHA & USCG Remote MCP Server Guide](https://dotverdict.com/guides/fmcsa-remote-mcp-server)
