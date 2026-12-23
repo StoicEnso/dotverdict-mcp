@@ -87,6 +87,8 @@ Channel: [DOT Verdict on YouTube (`@DOTVerdictApp`)](https://www.youtube.com/cha
 - [Best Free FMCSA Carrier Check Tool 2027 (Live USDOT & BMC-91X)](https://youtu.be/P0ZsOLvJzso) (live walkthrough of USDOT clearance verdicts, BMC-91X insurance checks, and federal source links)
 - [Best FMCSA Carrier Vetting & BMC-35 Alert Tools Compared (2027)](https://youtu.be/Q9LmlpWD_SU) (50-state OOS study breakdown, CSV dataset walkthrough, comparison guide, and Remote MCP setup)
 - [Check USDOT Insurance & Chameleon Carriers in 2 Seconds #shorts](https://youtube.com/shorts/8HwmJk5RzMA) (60-second Short on instant USDOT insurance and shared-contact screening)
+- [Free FMCSA & OSHA Remote MCP Server (Zero-Auth Claude Code & Cursor Setup)](https://www.youtube.com/watch?v=g-ajnjzIa2M) (zero-auth Remote MCP setup across FMCSA/USDOT, U.S. DOL OSHA, and USCG PSIX endpoints for Claude Code and Cursor)
+- [FMCSA Chameleon Carrier Checker API (Free Live USDOT, OSHA & USCG JSON + MCP)](https://www.youtube.com/watch?v=LcX9ciRK2mc) (walkthrough of the [Chameleon Carrier Checker API](https://dotverdict.com/chameleon-carrier-checker) covering FMCSA/USDOT, U.S. DOL OSHA, and USCG PSIX live JSON and MCP)
 
 ## Example prompts
 
