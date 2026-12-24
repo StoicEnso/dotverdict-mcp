@@ -89,6 +89,7 @@ Channel: [DOT Verdict on YouTube (`@DOTVerdictApp`)](https://www.youtube.com/cha
 - [Check USDOT Insurance & Chameleon Carriers in 2 Seconds #shorts](https://youtube.com/shorts/8HwmJk5RzMA) (60-second Short on instant USDOT insurance and shared-contact screening)
 - [Free FMCSA & OSHA Remote MCP Server (Zero-Auth Claude Code & Cursor Setup)](https://www.youtube.com/watch?v=g-ajnjzIa2M) (zero-auth Remote MCP setup across FMCSA/USDOT, U.S. DOL OSHA, and USCG PSIX endpoints for Claude Code and Cursor)
 - [FMCSA Chameleon Carrier Checker API (Free Live USDOT, OSHA & USCG JSON + MCP)](https://www.youtube.com/watch?v=LcX9ciRK2mc) (walkthrough of the [Chameleon Carrier Checker API](https://dotverdict.com/chameleon-carrier-checker) covering FMCSA/USDOT, U.S. DOL OSHA, and USCG PSIX live JSON and MCP)
+- [BMC-35 Insurance Cancellation Leads API & Weekly Trucking Fleet Feed (FMCSA 30-Day Window)](https://www.youtube.com/watch?v=_6BateZcK6w) (walkthrough of [BMC-35 insurance cancellation leads](https://dotverdict.com/bmc-35-insurance-cancellation-leads) and weekly trucking fleet feeds across the FMCSA 30-day window alongside DOT Verdict's FMCSA/USDOT, U.S. DOL OSHA, and USCG PSIX verification platform)
 
 ## Example prompts
 
